@@ -147,8 +147,8 @@ Evaluate which age groups are more likely to purchase bikes.
 
 ## 📷 Dashboard Preview
 
-*(Insert dashboard screenshot here)*
-
+*(Insert dashboard screenshot)*
+<img width="935" height="662" alt="Image" src="https://github.com/user-attachments/assets/d3261b8d-196f-4223-979a-affaf4d27e99" />
 ---
 
 ## 📬 Contribution & Feedback
